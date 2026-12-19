@@ -1,0 +1,7 @@
+.venv
+__pycache__
+*.ipynb
+*.pdf
+*.docx
+student-por.csv
+train_and_save.py
